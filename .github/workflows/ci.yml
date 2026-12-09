@@ -1,0 +1,11 @@
+name: correctness
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Optimized build and independent differential tests
+        run: make test
+      - name: Address and undefined-behavior sanitizers
+        run: make sanitize

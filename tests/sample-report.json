@@ -1,0 +1,21 @@
+{
+  "commands": [
+    "make test",
+    "make sanitize"
+  ],
+  "passed": true,
+  "random_streams": 50,
+  "random_events": 50000,
+  "targeted_events": 33,
+  "compared_event_states": 50033,
+  "fresh_process_deterministic_replays": 2,
+  "builds": [
+    "C++20 -O3 -DNDEBUG",
+    "C++20 -O1 -g -fsanitize=address,undefined"
+  ],
+  "source_sha256": {
+    "src/book.hpp": "29798b61b275023228cda7f535e4604f3794fc66d70bad5f9a9e401aa386cbd8",
+    "src/main.cpp": "9ebf24258a243033f1a0d0a73ba85e9e8771425ba173066cdcbac751b65bb435"
+  },
+  "limitations": "Synthetic fixtures, independent list-based oracle; no real exchange/feed compatibility or trading return validation."
+}
